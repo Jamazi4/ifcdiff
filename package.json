@@ -1,0 +1,29 @@
+{
+  "name": "ifcdiff",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test-diff": "tsx scripts/test-diff.ts",
+    "test-rels": "tsx scripts/test-rels.ts",
+    "postinstall": "node scripts/copy-wasm.mjs"
+  },
+  "dependencies": {
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "three": "^0.184.0",
+    "web-ifc": "^0.0.77"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.184.1",
+    "playwright-core": "^1.60.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "private": "true"
+}
