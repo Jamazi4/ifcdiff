@@ -9,7 +9,9 @@ models by GlobalId, and Three.js renders the result.
 
 ## Features
 
-- Load a **before** and an **after** IFC file (IFC2x3 / IFC4).
+- Load a **before** and an **after** IFC file — IFC2x3, IFC4 and IFC4x1–4x3
+  (4x1/4x2 are parsed via the 4x3 schema). Plain STEP `.ifc` only, no
+  `.ifcXML`/`.ifczip`.
 - Diff by GlobalId: **added** (green), **removed** (red), **modified** (orange),
   unchanged shown as a transparent gray shell.
 - Modified elements report what changed: direct attributes, property-set /
