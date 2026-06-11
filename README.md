@@ -72,3 +72,8 @@ vertices) so serialization noise between authoring tools (`0.0` vs `0.`) does
 not produce false positives. Elements present in only one file become
 added/removed; matching GlobalIds with differing data become modified, with a
 human-readable change list (`Pset_X.Prop: a → b`).
+
+## License
+
+[MIT](LICENSE). Note that the [web-ifc](https://github.com/ThatOpen/engine_web-ifc)
+dependency is licensed under MPL-2.0.
