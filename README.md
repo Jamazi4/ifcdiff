@@ -48,7 +48,7 @@ into `public/wasm/` automatically on `npm install`.
 ## How the diff works
 
 For every `IfcProduct` in both files (feature elements such as openings are
-excluded, matching ifcdiff), the loader extracts:
+excluded, matching IFCOpenShell's ifcdiff), the loader extracts:
 
 1. **Direct attributes** — primitive STEP attributes (Name, Tag, ObjectType,
    PredefinedType, …); entity references and OwnerHistory are ignored since
